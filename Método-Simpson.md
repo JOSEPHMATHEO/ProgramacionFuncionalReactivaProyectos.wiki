@@ -24,5 +24,16 @@ $$
 
 En donde:
 
-\[ x = \frac{a + b}{2} \]
+$$
+\ \overline{x} = \frac{a + b}{2} \
+$$
+
+
+Ejemplo: 
+
+Un ejemplo de aproximación es el siguiente:
+
+$$
+\ I = \int_{3}^{5} (-x^2 + 8x - 12) dx ≅ 7.33 \
+$$
 
