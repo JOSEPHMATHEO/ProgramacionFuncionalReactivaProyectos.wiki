@@ -39,6 +39,22 @@ def integracion(num:Double => Double, a: Int, b: Int)
 ```
 Como podemos observar, la función `integracion` recibe como parámetro una `función lambda` que recibe un Real(Double), también recibe como parámetro un valor (a límite inferior) de tipo Entero (Int) y otro valor (b límite superior) de tipo Entero (Int).
 
+
+## Creacion de funcion para calcular el margen de error
+
+El método no suele ser muy preciso en casos de que la función matemática presente muchas oscilaciones rápidas o discontinuidades, para ello, crearemos una función que calcule el margen de error de estas expresiones. El error es igual al valor absoluto de la resta entre el valor esperado y el valor obtenido.
+
+Nuestra función `maergenEr` recibirá como parámetros `x` de tipo Real(Double) siendo el valor esperado de la aproximación y el valor `y` de tipo Real(Double) siendo el valor obtenido
+
+```scala 3
+def maergenErr(x: Double, y: Double) = Math.abs(x - y)
+```
+
+Y su invocación seria tal que: se enviaría el valor esperado por la integración y el valor obtenido de la función `integracion ` el cual se le asigno previamente a la variable inmutable `aproximacion`  
+```scala 3
+val err = maergenErr(7.33, aproximacion)
+```
+
 ## Invocación de la función
 
 ```scala 3
